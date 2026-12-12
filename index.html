@@ -1,1 +1,87 @@
 
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EW1300G Dashboard</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f2f6f8;color:#263746}
+header{background:#20b99c;color:white;padding:20px;font-size:22px;font-weight:bold}
+nav{display:flex;overflow:auto;background:#20b99c}
+nav a{padding:15px 12px;color:white;text-decoration:none;white-space:nowrap}
+main{padding:16px}
+h2{font-size:21px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.card{padding:18px;border-radius:15px;color:white;min-height:120px;box-shadow:0 3px 10px #0001}
+.blue{background:#269fdf}
+.yellow{background:#f0bd19}
+.purple{background:#7665df}
+.green{background:#20b99c}
+.number{font-size:29px;font-weight:bold;margin-top:14px}
+.panel{background:white;padding:18px;margin-top:18px;border-radius:12px;box-shadow:0 2px 8px #0001}
+.item{padding:15px 5px;border-bottom:1px solid #eee}
+.item:last-child{border:0}
+.status{color:#20ae85;font-weight:bold}
+footer{text-align:center;padding:25px;color:#888}
+</style>
+</head>
+<body>
+<header>EW1300G Router</header>
+<nav>
+<a href="#home">🏠 Home</a>
+<a href="#clients">👥 Clients</a>
+<a href="#wifi">📶 Wi-Fi</a>
+<a href="#internet">🌐 Internet</a>
+<a href="#system">⚙️ More</a>
+</nav>
+<main id="home">
+<h2>Dashboard</h2>
+<div class="cards">
+<div class="card blue">
+Online Clients
+<div class="number">--</div>
+</div>
+<div class="card yellow">
+Total Clients
+<div class="number">--</div>
+</div>
+<div class="card purple">
+CPU Usage
+<div class="number">--%</div>
+</div>
+<div class="card green">
+Router Status
+<div class="number">Unknown</div>
+</div>
+</div>
+<div class="panel" id="clients">
+<h3>👥 Client Management</h3>
+<div class="item">Connected Devices</div>
+<div class="item">MAC Allow List</div>
+<div class="item">DHCP Clients</div>
+</div>
+<div class="panel" id="wifi">
+<h3>📶 Wi-Fi Settings</h3>
+<div class="item">2.4 GHz Wi-Fi</div>
+<div class="item">5 GHz Wi-Fi</div>
+<div class="item">Wi-Fi Password</div>
+</div>
+<div class="panel" id="internet">
+<h3>🌐 Internet Settings</h3>
+<div class="item">WAN Status</div>
+<div class="item">LAN Settings</div>
+<div class="item">DNS Settings</div>
+</div>
+<div class="panel" id="system">
+<h3>⚙️ System Settings</h3>
+<div class="item">Firmware Information</div>
+<div class="item">System Status</div>
+<div class="item">Router Reboot</div>
+</div>
+</main>
+<footer>Ruijie EW1300G Custom Dashboard</footer>
+</body>
+</html>
